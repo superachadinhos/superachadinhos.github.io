@@ -1,49 +1,51 @@
-# Site Achadinhos — pronto para publicar no GitHub Pages
+# Site Super Achadinhos — pronto para publicar no GitHub Pages
 
 ## Status (2026-12-10)
 - O site está COMPLETO e testado localmente (todas as páginas retornam HTTP 200).
-- NÃO foi publicado ainda: a criação do repositório `bryancarol.github.io` (e do
-  alternativo `achadinhos`) falhou com `403 Resource not accessible by integration`.
-  Causa: o aplicativo Muse do GitHub ainda não foi instalado na conta `bryancarol`
-  (pendência registrada desde 2026-12-07). Sem a instalação, a integração não tem
-  permissão para criar repositórios nem enviar arquivos.
+- Nome do site: **Super Achadinhos** (antes "Achadinhos da Shopee").
+- O site já foi publicado em https://bryancarol.github.io/ (commit
+  7ea2fab0d329eeb9973f44f188f31eb4ffbd4ef6). A conta do GitHub foi renomeada
+  para **superachadinhos**, mas o repositório ainda se chama
+  `bryancarol.github.io` — falta renomear o repositório para
+  `superachadinhos.github.io` em
+  https://github.com/superachadinhos/bryancarol.github.io/settings para o
+  endereço novo funcionar. Depois de renomeado, é só enviar os arquivos
+  atualizados desta pasta para a branch `main` com `push_files`.
 
-## O que falta (passo do Douglas, dono da conta)
-1. Instalar o app Muse no GitHub: https://github.com/apps/meta-muse-ai/installations/new
-   - Escolher "All repositories" (mais simples) ou, se preferir selecionar,
-     criar antes o repositório público `bryancarol.github.io` em github.com e
-     selecioná-lo na instalação.
-2. Avisar a Coringa quando terminar. Aí basta enviar estes arquivos.
+## O que o site tem agora
+- Página inicial com seção **Ofertas em destaque** (6 produtos com foto, preço
+  e botão "Ver oferta") e lista das 10 postagens.
+- **1 cartão de produto em cada postagem** (foto real do anúncio, nome, preço
+  verificado, desconto quando verificado no lote e botão "Ver oferta" com o
+  link de afiliado de Douglas — Shopee ou Mercado Livre).
+- **Aviso de afiliado** visível no rodapé de todas as páginas, em cada cartão
+  de produto e em parágrafo próprio na página Sobre.
+- Fotos reais dos anúncios, otimizadas e hospedadas localmente em `images/`
+  (nada de hotlink, nada de imagem gerada).
+- CSS profissional e responsivo (grade de ofertas, cartões de produto, botões
+  em destaque, layout adaptado para celular).
+
+## Conteúdo do site
+- `index.html` — página inicial com ofertas em destaque e lista das 10 postagens
+- `sobre.html` — sobre o site, a página do Facebook e o aviso de afiliado
+- `style.css` — CSS completo do site
+- `posts/` — 10 postagens originais em PT-BR, 191 a 243 palavras cada
+- `images/` — 10 fotos reais dos produtos (ver `NOTAS-PRODUTOS.md`)
+- `NOTAS-PRODUTOS.md` — produto por post: nome, preço, link, foto e fonte do lote
 
 ## Como publicar depois do desbloqueio
-Repositório de destino: `bryancarol.github.io` (site de usuário — o Pages publica
-automaticamente a partir da branch padrão; URL final: https://bryancarol.github.io/).
+Repositório de destino (após renomear): `superachadinhos.github.io`.
 Enviar todos os arquivos desta pasta para a branch `main` com `push_files`
-(owner `bryancarol`, repo `bryancarol.github.io`, message "Site Achadinhos").
-Depois, confirmar com: `curl -s -o /dev/null -w "%{http_code}" https://bryancarol.github.io/`
+(owner `superachadinhos`, repo `superachadinhos.github.io`).
+Depois, confirmar com:
+`curl -s -o /dev/null -w "%{http_code}" https://superachadinhos.github.io/`
 (esperado: 200) e conferir que o título e uma postagem aparecem na página.
 
-## Conteúdo do site (13 arquivos)
-- `index.html` — página inicial com apresentação e lista das 10 postagens
-- `sobre.html` — sobre o site e a página do Facebook
-- `style.css` — CSS simples, legível no celular
-- `posts/` — 10 postagens originais em PT-BR, 191 a 243 palavras cada:
-  1. como-aproveitar-ofertas.html
-  2. itens-de-cozinha.html
-  3. como-escolher-um-mop.html
-  4. organizacao-da-penteadeira.html
-  5. decoracao-barata.html
-  6. kit-de-limpeza.html
-  7. achadinhos-de-beleza.html
-  8. economia-na-limpeza.html
-  9. utensilios-dia-a-dia.html
-  10. guia-compras-de-natal.html
-
 ## Regras de conteúdo aplicadas
-- Sem preços, descontos, avaliações ou depoimentos inventados.
-- Sem produtos específicos da Amazon com preço.
-- Sem nenhum link de afiliado.
+- Sem preços, descontos, avaliações ou depoimentos inventados — tudo vem dos
+  arquivos de lote em `workspace/fluxo-afiliado-facebook/` (ver
+  `NOTAS-PRODUTOS.md`).
+- Sem produtos específicos da Amazon com preço (Douglas ainda não tem tag).
 - Todas as páginas linkam para a página do Facebook
-  https://www.facebook.com/profile.php?id=61597532155500 e convidam o leitor
-  a acompanhar as ofertas do dia por lá.
+  https://www.facebook.com/profile.php?id=61597532155500.
 - Textos escritos originalmente para este site, sem cópia de nenhuma fonte.
