@@ -265,3 +265,5 @@ footer.site-footer .affiliate-disclosure { font-size: .85rem; color: #888; max-w
   .featured-grid { grid-template-columns: 1fr; }
   nav.site-nav a { margin: 0 7px; font-size: .95rem; }
 }
+
+.featured-card a.featured-video-link { display:block; margin-top:8px; font-weight:600; font-size:.9rem; }
