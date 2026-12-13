@@ -164,3 +164,5 @@ footer.site-footer{background:#17181c;color:#c9ccd1;margin-top:20px}
   .section-head h2{font-size:1.3rem}
 }
 @media(max-width:400px){.featured-grid{gap:9px}.featured-button{font-size:.86rem;padding:11px 8px}}
+
+.video-facade video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
