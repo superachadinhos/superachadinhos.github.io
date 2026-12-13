@@ -267,3 +267,19 @@ footer.site-footer .affiliate-disclosure { font-size: .85rem; color: #888; max-w
 }
 
 .featured-card a.featured-video-link { display:block; margin-top:8px; font-weight:600; font-size:.9rem; }
+
+/* Busca, filtros, WhatsApp (auditoria 13/12/2026) */
+.prices-note { text-align:center; color:#777; font-size:.9rem; margin:4px 0 10px; }
+.whats-banner { text-align:center; margin:10px 0 16px; }
+.whats-banner a { display:inline-block; background:#25d366; color:#fff; font-weight:700; text-decoration:none; padding:12px 20px; border-radius:999px; }
+nav.site-nav a.nav-whats { color:#128c4b; font-weight:700; }
+.search-box { max-width:640px; margin:0 auto 20px; text-align:center; }
+.search-box input[type="search"] { width:100%; box-sizing:border-box; padding:13px 16px; font-size:1rem; border:2px solid var(--borda,#ddd); border-radius:999px; outline:none; }
+.search-box input[type="search"]:focus { border-color:#f97316; }
+.filter-chips { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:12px; }
+.filter-chips .chip { border:1.5px solid #ddd; background:#fff; border-radius:999px; padding:7px 14px; font-size:.92rem; cursor:pointer; }
+.filter-chips .chip.active { background:#f97316; border-color:#f97316; color:#fff; font-weight:700; }
+.no-results { color:#777; margin-top:14px; }
+footer.site-footer .footer-links a { margin:0 2px; }
+.whats-float { position:fixed; right:14px; bottom:14px; z-index:50; background:#25d366; color:#fff; font-weight:700; text-decoration:none; padding:12px 16px; border-radius:999px; box-shadow:0 4px 14px rgba(0,0,0,.25); }
+@media (min-width:721px){ .whats-float{ display:none; } }
