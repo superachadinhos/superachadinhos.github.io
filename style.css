@@ -95,15 +95,17 @@ main{max-width:1240px;margin:0 auto;padding:22px 20px 54px}
 .featured-video-link{align-self:center;font-size:.83rem;font-weight:700;color:var(--cinza)}
 .featured-video-link:hover{color:var(--laranja)}
 
-/* Vídeo clique-para-assistir */
-.video-facade{position:relative;cursor:pointer;background:#111}
-.video-play{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(180deg,transparent 46%,rgba(0,0,0,.55));cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:9px;padding-bottom:20px;font:inherit}
+/* Vídeo clique-para-assistir: proporção 9:16 travada desde o pôster,
+   pra tela não esticar nem o card pular ao dar play */
+.video-facade{position:relative;cursor:pointer;background:#000;aspect-ratio:9/16;width:min(100%,42.1875vh);max-height:75vh;margin:0 auto;overflow:hidden}
+.video-facade img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;background:#000}
+.video-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:linear-gradient(180deg,transparent 46%,rgba(0,0,0,.55));cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:9px;padding-bottom:20px;font:inherit;z-index:2}
 .video-play-icon{width:60px;height:60px;border-radius:50%;background:rgba(238,77,45,.96);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.35rem;padding-left:4px;box-shadow:0 10px 24px rgba(0,0,0,.4);transition:.16s}
 .video-facade:hover .video-play-icon{transform:scale(1.1)}
 .video-play-text{color:#fff;font-weight:800;font-size:.88rem;text-shadow:0 2px 8px rgba(0,0,0,.6)}
-.video-facade.playing{aspect-ratio:9/16}
 .video-facade.playing img,.video-facade.playing .video-play{display:none}
-.video-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-facade iframe,.video-facade video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.video-facade video{object-fit:contain}
 
 .affiliate-note{color:var(--cinza);font-size:.88rem;margin:20px 2px 0}
 
@@ -164,5 +166,3 @@ footer.site-footer{background:#17181c;color:#c9ccd1;margin-top:20px}
   .section-head h2{font-size:1.3rem}
 }
 @media(max-width:400px){.featured-grid{gap:9px}.featured-button{font-size:.86rem;padding:11px 8px}}
-
-.video-facade video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
