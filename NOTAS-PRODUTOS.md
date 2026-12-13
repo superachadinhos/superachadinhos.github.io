@@ -41,6 +41,5 @@ Fone Bluetooth · Mini Umidificador Astronauta.
 - Sem escassez inventada ("últimas unidades") e sem desconto sem verificação.
 - Quando o lote diz que a página não exibe preço original, o cartão mostra só o
   preço atual, sem alegação de desconto.
-- Nenhum link da Amazon (Douglas ainda não tem tag de afiliado Amazon).
 - Aviso de afiliado visível no rodapé de todas as páginas, em cada cartão de
   produto e em parágrafo próprio na página Sobre.

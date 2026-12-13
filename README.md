@@ -45,7 +45,6 @@ Depois, confirmar com:
 - Sem preços, descontos, avaliações ou depoimentos inventados — tudo vem dos
   arquivos de lote em `workspace/fluxo-afiliado-facebook/` (ver
   `NOTAS-PRODUTOS.md`).
-- Sem produtos específicos da Amazon com preço (Douglas ainda não tem tag).
 - Todas as páginas linkam para a página do Facebook
   https://www.facebook.com/profile.php?id=61597532155500.
 - Textos escritos originalmente para este site, sem cópia de nenhuma fonte.
