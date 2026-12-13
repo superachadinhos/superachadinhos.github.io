@@ -48,3 +48,12 @@ Depois, confirmar com:
 - Todas as páginas linkam para a página do Facebook
   https://www.facebook.com/profile.php?id=61597532155500.
 - Textos escritos originalmente para este site, sem cópia de nenhuma fonte.
+
+## Regra de vídeos (2026-12-13)
+- Vídeos do site SEM mensagem/etiqueta de "conteúdo gerado por IA": nunca usar
+  embed/iframe do TikTok (o player do TikTok exibe essa etiqueta). Sempre
+  player local hospedado no próprio site: card `video-facade local-video` com
+  `data-video-file` apontando para partes `.partNN.txt` em base64 em `videos/`
+  (mesmo padrão dos cards BTS/v2), vídeo 9:16 sem deformar, mantendo pôster,
+  preço, link da oferta e botão "Ver oferta". Sem link "abrir no TikTok" nos
+  cards de vídeo.
