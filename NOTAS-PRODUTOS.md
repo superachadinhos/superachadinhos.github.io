@@ -43,3 +43,11 @@ Fone Bluetooth · Mini Umidificador Astronauta.
   preço atual, sem alegação de desconto.
 - Aviso de afiliado visível no rodapé de todas as páginas, em cada cartão de
   produto e em parágrafo próprio na página Sobre.
+
+## Quantidades vendidas conferidas em 2026-12-14
+
+Conferidas ao vivo na página de cada anúncio (link de afiliado), para o selo
+verde de vendidos dos cards. Flamengo atualizado de 708 para 790 vendidos.
+Trio Leão e Mini Umidificador exibiam "0 Vendidos" e ficaram sem selo.
+Kit Principia: preço do card corrigido para de R$ 130,00 por R$ 66,95 (-49%),
+3 mil+ vendidos (antes R$ 32,88).

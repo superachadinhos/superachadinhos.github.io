@@ -57,3 +57,13 @@ Depois, confirmar com:
   (mesmo padrão dos cards BTS/v2), vídeo 9:16 sem deformar, mantendo pôster,
   preço, link da oferta e botão "Ver oferta". Sem link "abrir no TikTok" nos
   cards de vídeo.
+
+## Regra do selo de vendidos (2026-12-14)
+- Todo anúncio do site (cards da inicial e das postagens) mostra o selo verde
+  de quantidade vendida, igual ao do Kit 3 Quadros Flamengo, com o número real
+  exibido na página do anúncio da loja (Shopee/Mercado Livre), conferido na
+  data da atualização. Nunca inventar nem estimar.
+- Anúncio que exibe "0 vendidos" fica sem selo até ter vendas (em 14/12/2026:
+  Quadro Trio Leão e Mini Umidificador Astronauta).
+- Selo: `<span class="discount sold-badge" style="background:#eef7ee;color:#1a7f37">X vendidos</span>`
+  dentro do parágrafo de preço do card.
