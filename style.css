@@ -157,3 +157,19 @@ footer.site-footer{background:#17181c;color:#c9ccd1;margin-top:20px}
   .section-head h2{font-size:1.3rem}
 }
 @media(max-width:400px){.featured-grid{gap:9px}.featured-button{font-size:.86rem;padding:11px 8px}}
+
+/* Banners próprios de afiliado (monetização 16/12/2026) */
+.affiliate-banner{display:flex;gap:22px;align-items:center;background:#fff;border:2px solid #ffd3c2;border-radius:20px;padding:18px 22px;margin:22px 0;box-shadow:var(--sombra);position:relative;overflow:hidden}
+.affiliate-banner::before{content:"OFERTA";position:absolute;top:0;right:0;background:var(--laranja);color:#fff;font-size:.68rem;font-weight:900;letter-spacing:.1em;padding:5px 12px;border-radius:0 0 0 12px}
+.affiliate-banner img{width:170px;height:170px;object-fit:cover;border-radius:14px;flex:none;background:#f7f7f8}
+.banner-info h2,.banner-info h3{margin:4px 0 6px;font-size:1.35rem;line-height:1.25;letter-spacing:-.02em}
+.banner-kicker{margin:0;font-size:.74rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--laranja)}
+.banner-info p{margin:0 0 10px;color:var(--cinza)}
+.banner-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.banner-price .old{color:#9aa0a6;text-decoration:line-through;font-weight:600}
+.banner-price strong{font-size:1.9rem;font-weight:900;color:var(--laranja-esc);line-height:1}
+.banner-off{background:#e6f6ec;color:#128c4a;font-weight:900;font-size:.82rem;padding:4px 10px;border-radius:999px}
+.banner-btn{display:inline-block;background:linear-gradient(135deg,var(--laranja),var(--laranja2));color:#fff;font-weight:900;padding:13px 24px;border-radius:999px;box-shadow:0 8px 18px rgba(238,77,45,.3)}
+.banner-btn:hover{color:#fff;filter:brightness(1.06)}
+.banner-note{font-size:.8rem;color:#9aa0a6;margin:10px 0 0}
+@media(max-width:640px){.affiliate-banner{flex-direction:column;text-align:center;padding:18px 16px}.affiliate-banner img{width:100%;max-width:320px;height:auto;aspect-ratio:1/1}.banner-price{justify-content:center}}
